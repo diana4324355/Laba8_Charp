@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab8_Diana", "Lab8_Diana.csproj", "{03E98FFF-E4FE-4DAE-8923-2913414241DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03E98FFF-E4FE-4DAE-8923-2913414241DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03E98FFF-E4FE-4DAE-8923-2913414241DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03E98FFF-E4FE-4DAE-8923-2913414241DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03E98FFF-E4FE-4DAE-8923-2913414241DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BECB3A21-E356-4D6C-B814-30D75E332C44}
+	EndGlobalSection
+EndGlobal
